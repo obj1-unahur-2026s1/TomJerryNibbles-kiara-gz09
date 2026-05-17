@@ -1,17 +1,51 @@
 import tomJerryNibbles.*
 
 describe "Grupo de test" {
-
-  test "test 1" {
-    assert.equals(100, 50+50)
+  test "La velocidad max de Tom es 10"{
+    assert.equals(10, tom.velocidadMax())
   }
 
-  test "test 3" {
-    assert.that(true)
+  test "Come a Jerry, y su velociad max es 18.7"{
+    tom.comerRaton(jerry)
+    assert.equals(15.2, tom.velocidadMax())
+    assert.equals(102, tom.energia())
+
+  }
+  test "Corre 24 metros y su velocidad max es 14"{
+    tom.comerRaton(jerry)
+    tom.correr(24)
+    assert.equals(14, tom.velocidadMax())
+    assert.equals(90, tom.energia())
+
   }
 
-  test "test 4" {
-    assert.notThat(false)
+  test "Come a Nibbles, y su velociad max es 18.7"{
+    tom.comerRaton(jerry)
+    tom.correr(24)
+    tom.comerRaton(nibbles)
+    assert.equals(18.7, tom.velocidadMax())
+    assert.equals(137, tom.energia())
   }
 
+  test "Jerry cumple 3 años y tom se lo morfa"{
+    tom.comerRaton(jerry)
+    tom.correr(24)
+    tom.comerRaton(nibbles) 
+    jerry.cumplirAños()  
+    tom.comerRaton(jerry)
+    assert.equals(209, tom.energia())
+    assert.equals(25.9, tom.velocidadMax())
+  
+  }
+  test "Tom corre 24 metros y su energia es 190"{
+    tom.comerRaton(jerry)
+    tom.correr(24)
+    tom.comerRaton(nibbles)
+    jerry.cumplirAños()
+    jerry.cumplirAños()
+    jerry.cumplirAños()
+    tom.comerRaton(jerry)
+    tom.correr(24)
+    assert.equals(190, tom.energia())
+  }
 }

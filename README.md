@@ -5,7 +5,7 @@ Hacer un sistema en wollok que modele al gato tom y a los ratones jerry y nibble
 
 El sistema tiene dos casos de uso principales: 
 * Indicar que tom comió un ratón ( aclarando cuál ratón comió)  
-* Indicar que tom corrió una distancia (aclarando cuantos metros). 
+* Indicar que  tom corrió una distancia (aclarando cuantos metros). 
 
 Lo que nos interesa de tom es saber la velocidad máxima a la que puede correr.
 
